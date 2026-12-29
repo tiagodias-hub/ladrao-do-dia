@@ -1,0 +1,913 @@
+29/11/2026 07:58 - As mensagens e as chamadas são protegidas com a criptografia de ponta a ponta.
+29/11/2026 07:58 - Carlos Vidraçaria criou o grupo "Equipe Horizonte Vidros"
+01/12/2026 07:35 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+01/12/2026 09:29 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+01/12/2026 09:46 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+01/12/2026 10:35 - Carlos Vidraçaria: pode
+01/12/2026 11:07 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+01/12/2026 11:32 - Carlos Vidraçaria: vou ver
+01/12/2026 11:36 - Carlos Vidraçaria: <Mídia oculta>
+01/12/2026 13:06 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+01/12/2026 13:12 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+01/12/2026 13:14 - Beto Instalação: Faltou a borracha do box, alguém leva na obra?
+01/12/2026 13:39 - Carlos Vidraçaria: agora não consigo, depois te falo
+01/12/2026 13:43 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+01/12/2026 14:17 - Ana Atendimento: Duda me manda o boleto do Sr. Paulo de novo, ele disse que não chegou
+01/12/2026 14:23 - Carlos Vidraçaria: ok
+01/12/2026 14:27 - Carlos Vidraçaria: vou ver
+01/12/2026 14:34 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+01/12/2026 14:49 - Carlos Vidraçaria: Ana, pode passar sim
+01/12/2026 14:54 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+01/12/2026 15:01 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+01/12/2026 15:04 - Carlos Vidraçaria: <Mídia oculta>
+01/12/2026 15:28 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+01/12/2026 15:53 - Carlos Vidraçaria: <Mídia oculta>
+01/12/2026 16:01 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+01/12/2026 16:03 - Carlos Vidraçaria: vou ver
+01/12/2026 16:12 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+01/12/2026 16:12 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+01/12/2026 16:14 - Carlos Vidraçaria: vou ver
+01/12/2026 16:15 - Carlos Vidraçaria: Pessoal, todo pedido tem que vir com medida, endereço e telefone. de novo isso
+01/12/2026 16:24 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+01/12/2026 16:44 - Carlos Vidraçaria: pode
+01/12/2026 16:47 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+01/12/2026 16:49 - Carlos Vidraçaria: <Mídia oculta>
+01/12/2026 16:54 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+01/12/2026 17:06 - Carlos Vidraçaria: <Mídia oculta>
+01/12/2026 17:06 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+01/12/2026 18:19 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+01/12/2026 18:21 - Carlos Vidraçaria: pode
+01/12/2026 18:37 - Carlos Vidraçaria: <Mídia oculta>
+01/12/2026 18:44 - Carlos Vidraçaria: <Mídia oculta>
+01/12/2026 18:44 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+01/12/2026 19:02 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+01/12/2026 19:32 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+01/12/2026 20:18 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+01/12/2026 20:25 - Duda Financeiro: Ana quem fechou o pedido 2231? preciso emitir a nota
+01/12/2026 20:45 - Duda Financeiro: Ana quem fechou o pedido 2231? preciso emitir a nota
+01/12/2026 20:47 - Carlos Vidraçaria: <Mídia oculta>
+01/12/2026 21:13 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+01/12/2026 21:22 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+01/12/2026 21:40 - Carlos Vidraçaria: pode
+01/12/2026 23:03 - Carlos Vidraçaria: <Mídia oculta>
+02/12/2026 07:25 - Ana Atendimento: Cliente perguntou se a gente instala espelho com led, a gente faz?
+02/12/2026 07:38 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+02/12/2026 07:52 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+02/12/2026 08:40 - Carlos Vidraçaria: <Mídia oculta>
+02/12/2026 10:17 - Carlos Vidraçaria: Beto e a obra do condomínio? já terminou?
+02/12/2026 10:59 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+02/12/2026 11:14 - Carlos Vidraçaria: <Mídia oculta>
+02/12/2026 11:25 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+02/12/2026 11:50 - Carlos Vidraçaria: pode
+02/12/2026 13:37 - Carlos Vidraçaria: <Mídia oculta>
+02/12/2026 13:57 - Carlos Vidraçaria: Ana, pode passar sim
+02/12/2026 14:56 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+02/12/2026 15:06 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+02/12/2026 16:12 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+02/12/2026 16:25 - Carlos Vidraçaria: <Mídia oculta>
+02/12/2026 16:47 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+02/12/2026 16:57 - Carlos Vidraçaria: Beto e a obra do condomínio? já terminou?
+02/12/2026 17:27 - Carlos Vidraçaria: pode
+02/12/2026 17:57 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+02/12/2026 17:59 - Carlos Vidraçaria: <Mídia oculta>
+02/12/2026 18:44 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+02/12/2026 20:45 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+02/12/2026 21:50 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+02/12/2026 22:38 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+02/12/2026 23:45 - Carlos Vidraçaria: <Mídia oculta>
+03/12/2026 08:12 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+03/12/2026 08:17 - Carlos Vidraçaria: vou ver
+03/12/2026 08:24 - Ana Atendimento: Cliente ligando aqui (11) 98888-0000 querendo previsão da instalação, o que eu falo?
+03/12/2026 08:41 - Beto Instalação: <Mídia oculta>
+03/12/2026 09:16 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+03/12/2026 09:22 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+03/12/2026 10:10 - Carlos Vidraçaria: <Mídia oculta>
+03/12/2026 10:15 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+03/12/2026 10:40 - Carlos Vidraçaria: pode
+03/12/2026 10:57 - Carlos Vidraçaria: <Mídia oculta>
+03/12/2026 11:06 - Carlos Vidraçaria: <Mídia oculta>
+03/12/2026 11:43 - Carlos Vidraçaria: <Mídia oculta>
+03/12/2026 12:05 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+03/12/2026 12:27 - Duda Financeiro: Ana quem fechou o pedido 2231? preciso emitir a nota
+03/12/2026 12:49 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+03/12/2026 12:52 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+03/12/2026 13:01 - Carlos Vidraçaria: vou ver
+03/12/2026 13:54 - Carlos Vidraçaria: Beto e a obra do condomínio? já terminou?
+03/12/2026 14:28 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+03/12/2026 14:43 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+03/12/2026 14:53 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+03/12/2026 15:11 - Carlos Vidraçaria: Ana, pode passar sim
+03/12/2026 15:30 - Beto Instalação: <Mídia oculta>
+03/12/2026 15:32 - Carlos Vidraçaria: <Mídia oculta>
+03/12/2026 16:35 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+03/12/2026 16:44 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+03/12/2026 16:52 - Ana Atendimento: Duda me manda o boleto do Sr. Paulo de novo, ele disse que não chegou
+03/12/2026 17:02 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+03/12/2026 17:06 - Duda Financeiro: Alguém me passa o CPF do cliente do espelho? pra emitir nota
+03/12/2026 17:08 - Carlos Vidraçaria: agora não consigo, depois te falo
+03/12/2026 17:42 - Carlos Vidraçaria: vou ver
+03/12/2026 17:49 - Duda Financeiro: Alguém me passa o CPF do cliente do espelho? pra emitir nota
+03/12/2026 17:50 - Carlos Vidraçaria: Ana, pode passar sim
+03/12/2026 17:57 - Carlos Vidraçaria: <Mídia oculta>
+03/12/2026 18:01 - Carlos Vidraçaria: agora não consigo, depois te falo
+03/12/2026 18:57 - Ana Atendimento: Cliente perguntou se a gente instala espelho com led, a gente faz?
+03/12/2026 20:12 - Carlos Vidraçaria: pode
+03/12/2026 20:14 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+03/12/2026 20:38 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+03/12/2026 20:43 - Carlos Vidraçaria: pode
+03/12/2026 20:43 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+03/12/2026 22:15 - Carlos Vidraçaria: Ana, pode passar sim
+03/12/2026 22:54 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+04/12/2026 07:35 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+04/12/2026 07:52 - Duda Financeiro: Alguém me passa o CPF do cliente do espelho? pra emitir nota
+04/12/2026 08:01 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+04/12/2026 08:19 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+04/12/2026 08:32 - Carlos Vidraçaria: agora não consigo, depois te falo
+04/12/2026 10:02 - Beto Instalação: Faltou a borracha do box, alguém leva na obra?
+04/12/2026 10:16 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+04/12/2026 10:25 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+04/12/2026 11:22 - Carlos Vidraçaria: Ana, pode passar sim
+04/12/2026 13:20 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+04/12/2026 13:40 - Carlos Vidraçaria: Ana, pode passar sim
+04/12/2026 14:06 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+04/12/2026 14:41 - Beto Instalação: Faltou a borracha do box, alguém leva na obra?
+04/12/2026 15:21 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+04/12/2026 15:31 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+04/12/2026 15:32 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+04/12/2026 15:35 - Ana Atendimento: Duda o pix da Fernanda caiu? ela mandou o comprovante
+04/12/2026 15:53 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+04/12/2026 16:28 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+04/12/2026 16:37 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+04/12/2026 16:53 - Carlos Vidraçaria: Ana, pode passar sim
+04/12/2026 17:11 - Carlos Vidraçaria: <Mídia oculta>
+04/12/2026 17:17 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+04/12/2026 17:55 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+04/12/2026 18:04 - Carlos Vidraçaria: Ana, pode passar sim
+04/12/2026 18:48 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+04/12/2026 19:28 - Carlos Vidraçaria: <Mídia oculta>
+04/12/2026 19:45 - Carlos Vidraçaria: vou ver
+04/12/2026 19:57 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+04/12/2026 19:57 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+04/12/2026 20:04 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+04/12/2026 20:09 - Carlos Vidraçaria: <Mídia oculta>
+04/12/2026 20:37 - Carlos Vidraçaria: agora não consigo, depois te falo
+04/12/2026 20:38 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+04/12/2026 21:47 - Carlos Vidraçaria: pode
+04/12/2026 23:38 - Carlos Vidraçaria: <Mídia oculta>
+05/12/2026 07:30 - Carlos Vidraçaria: <Mídia oculta>
+05/12/2026 08:51 - Ana Atendimento: Cliente ligando aqui (11) 98888-0000 querendo previsão da instalação, o que eu falo?
+05/12/2026 09:14 - Beto Instalação: Faltou a borracha do box, alguém leva na obra?
+05/12/2026 09:25 - Ana Atendimento: Cliente perguntou se a gente instala espelho com led, a gente faz?
+05/12/2026 10:14 - Beto Instalação: Faltou a borracha do box, alguém leva na obra?
+05/12/2026 10:26 - Carlos Vidraçaria: agora não consigo, depois te falo
+05/12/2026 10:30 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+05/12/2026 10:50 - Beto Instalação: <Mídia oculta>
+05/12/2026 11:16 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+05/12/2026 11:23 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+05/12/2026 11:31 - Duda Financeiro: Ana quem fechou o pedido 2231? preciso emitir a nota
+05/12/2026 11:43 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+05/12/2026 11:56 - Carlos Vidraçaria: <Mídia oculta>
+05/12/2026 12:14 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+05/12/2026 12:25 - Carlos Vidraçaria: agora não consigo, depois te falo
+05/12/2026 13:25 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+05/12/2026 13:29 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+05/12/2026 13:30 - Carlos Vidraçaria: agora não consigo, depois te falo
+05/12/2026 13:32 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+05/12/2026 13:33 - Carlos Vidraçaria: ok
+05/12/2026 13:33 - Carlos Vidraçaria: Ana, pode passar sim
+05/12/2026 13:42 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+05/12/2026 13:44 - Carlos Vidraçaria: <Mídia oculta>
+05/12/2026 14:09 - Carlos Vidraçaria: <Mídia oculta>
+05/12/2026 15:14 - Carlos Vidraçaria: Duda quanto entrou essa semana?
+05/12/2026 15:17 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+05/12/2026 15:28 - Duda Financeiro: Alguém me passa o CPF do cliente do espelho? pra emitir nota
+05/12/2026 15:36 - Carlos Vidraçaria: <Mídia oculta>
+05/12/2026 15:42 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+05/12/2026 15:54 - Carlos Vidraçaria: pode
+05/12/2026 16:25 - Carlos Vidraçaria: ok
+05/12/2026 16:33 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+05/12/2026 16:35 - Carlos Vidraçaria: <Mídia oculta>
+05/12/2026 17:31 - Ana Atendimento: Duda o pix da Fernanda caiu? ela mandou o comprovante
+05/12/2026 17:41 - Carlos Vidraçaria: Ana, pode passar sim
+05/12/2026 18:17 - Carlos Vidraçaria: agora não consigo, depois te falo
+05/12/2026 18:28 - Carlos Vidraçaria: agora não consigo, depois te falo
+05/12/2026 18:49 - Carlos Vidraçaria: Pessoal, todo pedido tem que vir com medida, endereço e telefone. de novo isso
+06/12/2026 08:09 - Carlos Vidraçaria: <Mídia oculta>
+06/12/2026 12:50 - Carlos Vidraçaria: Pessoal, todo pedido tem que vir com medida, endereço e telefone. de novo isso
+06/12/2026 13:41 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+06/12/2026 14:09 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+06/12/2026 14:20 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+06/12/2026 14:21 - Carlos Vidraçaria: agora não consigo, depois te falo
+06/12/2026 14:40 - Carlos Vidraçaria: <Mídia oculta>
+06/12/2026 15:46 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+06/12/2026 20:35 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+07/12/2026 08:34 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+07/12/2026 08:39 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+07/12/2026 08:49 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+07/12/2026 10:04 - Carlos Vidraçaria: agora não consigo, depois te falo
+07/12/2026 10:04 - Ana Atendimento: Duda o pix da Fernanda caiu? ela mandou o comprovante
+07/12/2026 10:22 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+07/12/2026 10:45 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+07/12/2026 10:54 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+07/12/2026 11:27 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+07/12/2026 11:38 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+07/12/2026 11:40 - Carlos Vidraçaria: pode
+07/12/2026 11:44 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+07/12/2026 12:07 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+07/12/2026 12:48 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+07/12/2026 13:28 - Carlos Vidraçaria: <Mídia oculta>
+07/12/2026 13:48 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+07/12/2026 13:53 - Carlos Vidraçaria: pode
+07/12/2026 14:04 - Ana Atendimento: Duda o pix da Fernanda caiu? ela mandou o comprovante
+07/12/2026 14:29 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+07/12/2026 14:44 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+07/12/2026 15:25 - Carlos Vidraçaria: Ana, pode passar sim
+07/12/2026 15:59 - Carlos Vidraçaria: ok
+07/12/2026 16:19 - Carlos Vidraçaria: <Mídia oculta>
+07/12/2026 16:20 - Ana Atendimento: Cliente ligando aqui (11) 98888-0000 querendo previsão da instalação, o que eu falo?
+07/12/2026 16:22 - Carlos Vidraçaria: <Mídia oculta>
+07/12/2026 16:29 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+07/12/2026 16:54 - Carlos Vidraçaria: agora não consigo, depois te falo
+07/12/2026 17:25 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+07/12/2026 17:26 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+07/12/2026 17:31 - Carlos Vidraçaria: vou ver
+07/12/2026 17:34 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+07/12/2026 18:28 - Beto Instalação: <Mídia oculta>
+07/12/2026 19:08 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+07/12/2026 19:26 - Carlos Vidraçaria: Ana, pode passar sim
+08/12/2026 08:34 - Beto Instalação: Faltou a borracha do box, alguém leva na obra?
+08/12/2026 08:53 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+08/12/2026 09:27 - Ana Atendimento: Duda o pix da Fernanda caiu? ela mandou o comprovante
+08/12/2026 09:32 - Carlos Vidraçaria: ok
+08/12/2026 10:05 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+08/12/2026 10:05 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+08/12/2026 10:07 - Carlos Vidraçaria: <Mídia oculta>
+08/12/2026 11:36 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+08/12/2026 12:17 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+08/12/2026 12:27 - Carlos Vidraçaria: Ana, pode passar sim
+08/12/2026 13:05 - Carlos Vidraçaria: pode
+08/12/2026 13:08 - Ana Atendimento: Cliente perguntou se a gente instala espelho com led, a gente faz?
+08/12/2026 13:23 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+08/12/2026 13:29 - Ana Atendimento: Duda o pix da Fernanda caiu? ela mandou o comprovante
+08/12/2026 13:48 - Carlos Vidraçaria: pode
+08/12/2026 14:22 - Carlos Vidraçaria: Duda quanto entrou essa semana?
+08/12/2026 15:08 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+08/12/2026 15:13 - Ana Atendimento: Duda me manda o boleto do Sr. Paulo de novo, ele disse que não chegou
+08/12/2026 15:17 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+08/12/2026 15:17 - Carlos Vidraçaria: Beto e a obra do condomínio? já terminou?
+08/12/2026 15:33 - Carlos Vidraçaria: ok
+08/12/2026 15:42 - Carlos Vidraçaria: pode
+08/12/2026 16:11 - Ana Atendimento: Cliente ligando aqui (11) 98888-0000 querendo previsão da instalação, o que eu falo?
+08/12/2026 16:47 - Duda Financeiro: Ana quem fechou o pedido 2231? preciso emitir a nota
+08/12/2026 17:26 - Carlos Vidraçaria: ok
+08/12/2026 17:47 - Carlos Vidraçaria: Ana, pode passar sim
+08/12/2026 17:54 - Carlos Vidraçaria: <Mídia oculta>
+08/12/2026 17:54 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+08/12/2026 18:57 - Carlos Vidraçaria: Ana, pode passar sim
+08/12/2026 19:24 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+08/12/2026 20:09 - Duda Financeiro: Alguém me passa o CPF do cliente do espelho? pra emitir nota
+08/12/2026 20:13 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+08/12/2026 20:19 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+08/12/2026 20:39 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+08/12/2026 22:37 - Carlos Vidraçaria: Ana, pode passar sim
+08/12/2026 22:46 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+08/12/2026 23:13 - Carlos Vidraçaria: vou ver
+08/12/2026 23:39 - Carlos Vidraçaria: <Mídia oculta>
+09/12/2026 07:44 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+09/12/2026 08:30 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+09/12/2026 08:32 - Carlos Vidraçaria: <Mídia oculta>
+09/12/2026 08:44 - Ana Atendimento: Cliente ligando aqui (11) 98888-0000 querendo previsão da instalação, o que eu falo?
+09/12/2026 09:09 - Carlos Vidraçaria: agora não consigo, depois te falo
+09/12/2026 09:10 - Carlos Vidraçaria: <Mídia oculta>
+09/12/2026 09:11 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+09/12/2026 09:42 - Duda Financeiro: Alguém me passa o CPF do cliente do espelho? pra emitir nota
+09/12/2026 09:47 - Carlos Vidraçaria: <Mídia oculta>
+09/12/2026 09:58 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+09/12/2026 11:21 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+09/12/2026 11:56 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+09/12/2026 12:01 - Carlos Vidraçaria: <Mídia oculta>
+09/12/2026 12:38 - Ana Atendimento: Cliente perguntou se a gente instala espelho com led, a gente faz?
+09/12/2026 12:43 - Carlos Vidraçaria: <Mídia oculta>
+09/12/2026 12:43 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+09/12/2026 14:17 - Carlos Vidraçaria: Pessoal, todo pedido tem que vir com medida, endereço e telefone. de novo isso
+09/12/2026 14:25 - Ana Atendimento: Cliente perguntou se a gente instala espelho com led, a gente faz?
+09/12/2026 14:30 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+09/12/2026 14:33 - Carlos Vidraçaria: agora não consigo, depois te falo
+09/12/2026 14:33 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+09/12/2026 14:36 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+09/12/2026 15:03 - Beto Instalação: <Mídia oculta>
+09/12/2026 15:24 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+09/12/2026 15:26 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+09/12/2026 15:44 - Carlos Vidraçaria: Pessoal, todo pedido tem que vir com medida, endereço e telefone. de novo isso
+09/12/2026 15:48 - Carlos Vidraçaria: vou ver
+09/12/2026 16:06 - Ana Atendimento: Duda o pix da Fernanda caiu? ela mandou o comprovante
+09/12/2026 16:53 - Carlos Vidraçaria: <Mídia oculta>
+09/12/2026 17:20 - Beto Instalação: Faltou a borracha do box, alguém leva na obra?
+09/12/2026 17:31 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+09/12/2026 18:35 - Carlos Vidraçaria: agora não consigo, depois te falo
+09/12/2026 19:37 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+10/12/2026 08:46 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+10/12/2026 08:46 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+10/12/2026 09:15 - Carlos Vidraçaria: <Mídia oculta>
+10/12/2026 09:22 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+10/12/2026 09:25 - Beto Instalação: <Mídia oculta>
+10/12/2026 09:26 - Carlos Vidraçaria: <Mídia oculta>
+10/12/2026 09:28 - Ana Atendimento: Duda o pix da Fernanda caiu? ela mandou o comprovante
+10/12/2026 09:33 - Beto Instalação: <Mídia oculta>
+10/12/2026 09:58 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+10/12/2026 10:04 - Ana Atendimento: Duda me manda o boleto do Sr. Paulo de novo, ele disse que não chegou
+10/12/2026 10:18 - Carlos Vidraçaria: <Mídia oculta>
+10/12/2026 10:22 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+10/12/2026 10:24 - Carlos Vidraçaria: <Mídia oculta>
+10/12/2026 10:43 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+10/12/2026 10:44 - Carlos Vidraçaria: ok
+10/12/2026 10:48 - Carlos Vidraçaria: vou ver
+10/12/2026 10:55 - Carlos Vidraçaria: <Mídia oculta>
+10/12/2026 11:35 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+10/12/2026 11:47 - Carlos Vidraçaria: <Mídia oculta>
+10/12/2026 12:11 - Carlos Vidraçaria: <Mídia oculta>
+10/12/2026 12:32 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+10/12/2026 12:33 - Carlos Vidraçaria: agora não consigo, depois te falo
+10/12/2026 13:04 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+10/12/2026 13:44 - Carlos Vidraçaria: vou ver
+10/12/2026 14:03 - Carlos Vidraçaria: Duda quanto entrou essa semana?
+10/12/2026 14:11 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+10/12/2026 14:23 - Carlos Vidraçaria: vou ver
+10/12/2026 14:57 - Ana Atendimento: Duda me manda o boleto do Sr. Paulo de novo, ele disse que não chegou
+10/12/2026 15:09 - Carlos Vidraçaria: vou ver
+10/12/2026 15:28 - Ana Atendimento: Cliente ligando aqui (11) 98888-0000 querendo previsão da instalação, o que eu falo?
+10/12/2026 15:36 - Duda Financeiro: Ana quem fechou o pedido 2231? preciso emitir a nota
+10/12/2026 16:17 - Beto Instalação: Faltou a borracha do box, alguém leva na obra?
+10/12/2026 16:24 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+10/12/2026 16:46 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+10/12/2026 16:50 - Carlos Vidraçaria: Beto e a obra do condomínio? já terminou?
+10/12/2026 16:58 - Carlos Vidraçaria: <Mídia oculta>
+10/12/2026 17:01 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+10/12/2026 18:36 - Carlos Vidraçaria: agora não consigo, depois te falo
+10/12/2026 19:01 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+10/12/2026 19:03 - Carlos Vidraçaria: <Mídia oculta>
+10/12/2026 19:24 - Carlos Vidraçaria: vou ver
+10/12/2026 20:01 - Carlos Vidraçaria: <Mídia oculta>
+10/12/2026 20:37 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+10/12/2026 20:54 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+10/12/2026 21:02 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+10/12/2026 21:14 - Carlos Vidraçaria: ok
+10/12/2026 21:51 - Ana Atendimento: Duda me manda o boleto do Sr. Paulo de novo, ele disse que não chegou
+10/12/2026 22:09 - Carlos Vidraçaria: pode
+10/12/2026 22:18 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+11/12/2026 00:08 - Carlos Vidraçaria: agora não consigo, depois te falo
+11/12/2026 00:51 - Carlos Vidraçaria: <Mídia oculta>
+11/12/2026 08:54 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+11/12/2026 09:59 - Carlos Vidraçaria: Beto e a obra do condomínio? já terminou?
+11/12/2026 11:01 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+11/12/2026 11:38 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+11/12/2026 11:40 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+11/12/2026 11:48 - Duda Financeiro: Ana quem fechou o pedido 2231? preciso emitir a nota
+11/12/2026 11:50 - Beto Instalação: <Mídia oculta>
+11/12/2026 12:51 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+11/12/2026 14:26 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+11/12/2026 14:33 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+11/12/2026 14:38 - Carlos Vidraçaria: ok
+11/12/2026 14:48 - Carlos Vidraçaria: pode
+11/12/2026 14:55 - Ana Atendimento: Cliente ligando aqui (11) 98888-0000 querendo previsão da instalação, o que eu falo?
+11/12/2026 15:07 - Carlos Vidraçaria: ok
+11/12/2026 15:33 - Carlos Vidraçaria: <Mídia oculta>
+11/12/2026 16:03 - Duda Financeiro: Ana quem fechou o pedido 2231? preciso emitir a nota
+11/12/2026 16:10 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+11/12/2026 16:46 - Beto Instalação: <Mídia oculta>
+11/12/2026 16:58 - Carlos Vidraçaria: <Mídia oculta>
+11/12/2026 17:23 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+11/12/2026 17:28 - Carlos Vidraçaria: <Mídia oculta>
+11/12/2026 17:58 - Carlos Vidraçaria: Ana, pode passar sim
+11/12/2026 18:26 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+11/12/2026 18:26 - Carlos Vidraçaria: Ana, pode passar sim
+11/12/2026 20:04 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+11/12/2026 20:41 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+11/12/2026 20:44 - Carlos Vidraçaria: <Mídia oculta>
+11/12/2026 21:00 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+11/12/2026 21:41 - Ana Atendimento: Duda me manda o boleto do Sr. Paulo de novo, ele disse que não chegou
+12/12/2026 07:00 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+12/12/2026 07:51 - Carlos Vidraçaria: <Mídia oculta>
+12/12/2026 08:13 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+12/12/2026 08:24 - Carlos Vidraçaria: Ana, pode passar sim
+12/12/2026 08:35 - Carlos Vidraçaria: Duda quanto entrou essa semana?
+12/12/2026 08:53 - Carlos Vidraçaria: agora não consigo, depois te falo
+12/12/2026 09:10 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+12/12/2026 09:24 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+12/12/2026 09:29 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+12/12/2026 09:31 - Carlos Vidraçaria: <Mídia oculta>
+12/12/2026 09:36 - Carlos Vidraçaria: pode
+12/12/2026 09:38 - Beto Instalação: <Mídia oculta>
+12/12/2026 10:05 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+12/12/2026 10:14 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+12/12/2026 10:21 - Ana Atendimento: Duda me manda o boleto do Sr. Paulo de novo, ele disse que não chegou
+12/12/2026 10:31 - Carlos Vidraçaria: Ana, pode passar sim
+12/12/2026 10:45 - Carlos Vidraçaria: <Mídia oculta>
+12/12/2026 10:52 - Duda Financeiro: Alguém me passa o CPF do cliente do espelho? pra emitir nota
+12/12/2026 11:02 - Carlos Vidraçaria: <Mídia oculta>
+12/12/2026 11:09 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+12/12/2026 11:23 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+12/12/2026 11:24 - Carlos Vidraçaria: Ana, pode passar sim
+12/12/2026 11:34 - Carlos Vidraçaria: <Mídia oculta>
+12/12/2026 11:58 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+12/12/2026 13:32 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+12/12/2026 13:42 - Carlos Vidraçaria: <Mídia oculta>
+12/12/2026 13:52 - Carlos Vidraçaria: <Mídia oculta>
+12/12/2026 14:52 - Ana Atendimento: Duda o pix da Fernanda caiu? ela mandou o comprovante
+12/12/2026 15:04 - Carlos Vidraçaria: agora não consigo, depois te falo
+12/12/2026 15:44 - Carlos Vidraçaria: <Mídia oculta>
+12/12/2026 15:49 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+12/12/2026 16:22 - Ana Atendimento: Cliente ligando aqui (11) 98888-0000 querendo previsão da instalação, o que eu falo?
+12/12/2026 16:34 - Carlos Vidraçaria: agora não consigo, depois te falo
+12/12/2026 16:36 - Carlos Vidraçaria: Ana, pode passar sim
+12/12/2026 17:02 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+12/12/2026 17:27 - Carlos Vidraçaria: agora não consigo, depois te falo
+12/12/2026 17:36 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+12/12/2026 17:38 - Carlos Vidraçaria: <Mídia oculta>
+12/12/2026 17:48 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+12/12/2026 19:09 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+12/12/2026 19:14 - Carlos Vidraçaria: <Mídia oculta>
+12/12/2026 19:49 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+12/12/2026 19:51 - Carlos Vidraçaria: <Mídia oculta>
+12/12/2026 21:38 - Carlos Vidraçaria: Duda quanto entrou essa semana?
+13/12/2026 08:40 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+13/12/2026 13:46 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+13/12/2026 14:11 - Carlos Vidraçaria: <Mídia oculta>
+13/12/2026 16:27 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+13/12/2026 19:50 - Carlos Vidraçaria: <Mídia oculta>
+13/12/2026 21:21 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+14/12/2026 08:17 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+14/12/2026 08:19 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+14/12/2026 08:22 - Carlos Vidraçaria: <Mídia oculta>
+14/12/2026 08:27 - Duda Financeiro: Alguém me passa o CPF do cliente do espelho? pra emitir nota
+14/12/2026 08:28 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+14/12/2026 09:00 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+14/12/2026 09:30 - Carlos Vidraçaria: Ana, pode passar sim
+14/12/2026 10:06 - Carlos Vidraçaria: <Mídia oculta>
+14/12/2026 10:09 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+14/12/2026 10:25 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+14/12/2026 10:28 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+14/12/2026 10:30 - Carlos Vidraçaria: ok
+14/12/2026 10:30 - Carlos Vidraçaria: <Mídia oculta>
+14/12/2026 10:50 - Carlos Vidraçaria: <Mídia oculta>
+14/12/2026 11:59 - Carlos Vidraçaria: ok
+14/12/2026 11:59 - Duda Financeiro: Ana quem fechou o pedido 2231? preciso emitir a nota
+14/12/2026 12:11 - Carlos Vidraçaria: vou ver
+14/12/2026 12:23 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+14/12/2026 13:19 - Carlos Vidraçaria: Duda quanto entrou essa semana?
+14/12/2026 13:43 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+14/12/2026 14:15 - Carlos Vidraçaria: Pessoal, todo pedido tem que vir com medida, endereço e telefone. de novo isso
+14/12/2026 14:23 - Carlos Vidraçaria: agora não consigo, depois te falo
+14/12/2026 14:45 - Ana Atendimento: Cliente perguntou se a gente instala espelho com led, a gente faz?
+14/12/2026 14:59 - Beto Instalação: <Mídia oculta>
+14/12/2026 15:04 - Carlos Vidraçaria: vou ver
+14/12/2026 15:06 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+14/12/2026 15:08 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+14/12/2026 15:47 - Carlos Vidraçaria: <Mídia oculta>
+14/12/2026 15:49 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+14/12/2026 16:02 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+14/12/2026 16:08 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+14/12/2026 16:18 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+14/12/2026 16:22 - Beto Instalação: <Mídia oculta>
+14/12/2026 16:25 - Ana Atendimento: Cliente perguntou se a gente instala espelho com led, a gente faz?
+14/12/2026 16:29 - Duda Financeiro: Alguém me passa o CPF do cliente do espelho? pra emitir nota
+14/12/2026 16:48 - Carlos Vidraçaria: pode
+14/12/2026 17:11 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+14/12/2026 17:20 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+14/12/2026 17:31 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+14/12/2026 17:39 - Carlos Vidraçaria: pode
+14/12/2026 17:50 - Duda Financeiro: Ana quem fechou o pedido 2231? preciso emitir a nota
+14/12/2026 17:52 - Carlos Vidraçaria: <Mídia oculta>
+14/12/2026 18:03 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+14/12/2026 18:43 - Carlos Vidraçaria: <Mídia oculta>
+14/12/2026 18:46 - Carlos Vidraçaria: ok
+14/12/2026 19:29 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+14/12/2026 19:58 - Carlos Vidraçaria: <Mídia oculta>
+14/12/2026 20:44 - Carlos Vidraçaria: ok
+15/12/2026 08:22 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+15/12/2026 08:26 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+15/12/2026 08:57 - Carlos Vidraçaria: Ana, pode passar sim
+15/12/2026 09:10 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+15/12/2026 10:25 - Carlos Vidraçaria: <Mídia oculta>
+15/12/2026 11:22 - Carlos Vidraçaria: ok
+15/12/2026 11:25 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+15/12/2026 11:26 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+15/12/2026 11:37 - Carlos Vidraçaria: ok
+15/12/2026 12:06 - Carlos Vidraçaria: <Mídia oculta>
+15/12/2026 12:18 - Carlos Vidraçaria: Beto e a obra do condomínio? já terminou?
+15/12/2026 12:18 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+15/12/2026 12:20 - Carlos Vidraçaria: agora não consigo, depois te falo
+15/12/2026 12:25 - Carlos Vidraçaria: Duda quanto entrou essa semana?
+15/12/2026 12:41 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+15/12/2026 13:06 - Carlos Vidraçaria: <Mídia oculta>
+15/12/2026 14:27 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+15/12/2026 14:28 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+15/12/2026 14:44 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+15/12/2026 14:53 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+15/12/2026 15:13 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+15/12/2026 15:38 - Carlos Vidraçaria: <Mídia oculta>
+15/12/2026 15:42 - Carlos Vidraçaria: <Mídia oculta>
+15/12/2026 16:04 - Ana Atendimento: Duda o pix da Fernanda caiu? ela mandou o comprovante
+15/12/2026 16:05 - Ana Atendimento: Duda o pix da Fernanda caiu? ela mandou o comprovante
+15/12/2026 16:24 - Carlos Vidraçaria: Duda quanto entrou essa semana?
+15/12/2026 16:29 - Carlos Vidraçaria: vou ver
+15/12/2026 16:52 - Carlos Vidraçaria: <Mídia oculta>
+15/12/2026 17:07 - Beto Instalação: <Mídia oculta>
+15/12/2026 17:15 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+15/12/2026 17:17 - Carlos Vidraçaria: ok
+15/12/2026 17:54 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+15/12/2026 17:55 - Carlos Vidraçaria: ok
+15/12/2026 18:22 - Carlos Vidraçaria: ok
+15/12/2026 18:48 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+15/12/2026 19:09 - Carlos Vidraçaria: pode
+15/12/2026 19:10 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+15/12/2026 19:51 - Beto Instalação: <Mídia oculta>
+15/12/2026 21:17 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+15/12/2026 21:19 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+15/12/2026 21:29 - Carlos Vidraçaria: <Mídia oculta>
+16/12/2026 07:36 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+16/12/2026 07:57 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+16/12/2026 08:10 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+16/12/2026 08:11 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+16/12/2026 08:23 - Carlos Vidraçaria: agora não consigo, depois te falo
+16/12/2026 08:50 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+16/12/2026 09:20 - Carlos Vidraçaria: Ana, pode passar sim
+16/12/2026 10:26 - Duda Financeiro: Alguém me passa o CPF do cliente do espelho? pra emitir nota
+16/12/2026 10:38 - Carlos Vidraçaria: agora não consigo, depois te falo
+16/12/2026 10:57 - Carlos Vidraçaria: <Mídia oculta>
+16/12/2026 11:13 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+16/12/2026 12:39 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+16/12/2026 13:23 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+16/12/2026 14:27 - Duda Financeiro: Alguém me passa o CPF do cliente do espelho? pra emitir nota
+16/12/2026 14:33 - Ana Atendimento: Cliente perguntou se a gente instala espelho com led, a gente faz?
+16/12/2026 14:48 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+16/12/2026 14:57 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+16/12/2026 15:43 - Carlos Vidraçaria: <Mídia oculta>
+16/12/2026 15:58 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+16/12/2026 16:19 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+16/12/2026 16:34 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+16/12/2026 16:37 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+16/12/2026 16:49 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+16/12/2026 16:49 - Carlos Vidraçaria: agora não consigo, depois te falo
+16/12/2026 16:54 - Ana Atendimento: Duda o pix da Fernanda caiu? ela mandou o comprovante
+16/12/2026 16:59 - Carlos Vidraçaria: pode
+16/12/2026 17:01 - Carlos Vidraçaria: <Mídia oculta>
+16/12/2026 17:14 - Carlos Vidraçaria: Pessoal, todo pedido tem que vir com medida, endereço e telefone. de novo isso
+16/12/2026 17:48 - Carlos Vidraçaria: <Mídia oculta>
+16/12/2026 17:53 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+16/12/2026 18:49 - Carlos Vidraçaria: Ana, pode passar sim
+16/12/2026 19:55 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+16/12/2026 20:05 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+16/12/2026 20:46 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+16/12/2026 21:20 - Carlos Vidraçaria: <Mídia oculta>
+16/12/2026 22:01 - Carlos Vidraçaria: <Mídia oculta>
+16/12/2026 22:08 - Ana Atendimento: Duda me manda o boleto do Sr. Paulo de novo, ele disse que não chegou
+16/12/2026 22:10 - Carlos Vidraçaria: <Mídia oculta>
+16/12/2026 22:23 - Carlos Vidraçaria: <Mídia oculta>
+16/12/2026 22:55 - Carlos Vidraçaria: pode
+17/12/2026 08:07 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+17/12/2026 08:08 - Carlos Vidraçaria: <Mídia oculta>
+17/12/2026 08:53 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+17/12/2026 09:33 - Carlos Vidraçaria: pode
+17/12/2026 10:00 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+17/12/2026 10:02 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+17/12/2026 10:11 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+17/12/2026 10:14 - Carlos Vidraçaria: <Mídia oculta>
+17/12/2026 10:52 - Carlos Vidraçaria: <Mídia oculta>
+17/12/2026 11:12 - Carlos Vidraçaria: Duda quanto entrou essa semana?
+17/12/2026 11:21 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+17/12/2026 11:50 - Carlos Vidraçaria: <Mídia oculta>
+17/12/2026 11:54 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+17/12/2026 11:55 - Beto Instalação: Faltou a borracha do box, alguém leva na obra?
+17/12/2026 11:57 - Carlos Vidraçaria: <Mídia oculta>
+17/12/2026 12:17 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+17/12/2026 12:36 - Carlos Vidraçaria: <Mídia oculta>
+17/12/2026 12:50 - Ana Atendimento: Duda me manda o boleto do Sr. Paulo de novo, ele disse que não chegou
+17/12/2026 12:56 - Carlos Vidraçaria: Beto e a obra do condomínio? já terminou?
+17/12/2026 13:11 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+17/12/2026 13:12 - Beto Instalação: <Mídia oculta>
+17/12/2026 14:39 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+17/12/2026 14:51 - Carlos Vidraçaria: <Mídia oculta>
+17/12/2026 15:37 - Carlos Vidraçaria: <Mídia oculta>
+17/12/2026 16:05 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+17/12/2026 16:22 - Duda Financeiro: Ana quem fechou o pedido 2231? preciso emitir a nota
+17/12/2026 16:47 - Carlos Vidraçaria: <Mídia oculta>
+17/12/2026 17:13 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+17/12/2026 17:53 - Carlos Vidraçaria: ok
+17/12/2026 18:16 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+17/12/2026 18:33 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+17/12/2026 18:59 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+17/12/2026 19:10 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+17/12/2026 19:13 - Carlos Vidraçaria: agora não consigo, depois te falo
+17/12/2026 19:28 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+17/12/2026 19:30 - Carlos Vidraçaria: <Mídia oculta>
+17/12/2026 19:31 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+17/12/2026 20:13 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+17/12/2026 20:17 - Carlos Vidraçaria: <Mídia oculta>
+17/12/2026 20:28 - Ana Atendimento: Duda me manda o boleto do Sr. Paulo de novo, ele disse que não chegou
+17/12/2026 20:46 - Carlos Vidraçaria: <Mídia oculta>
+18/12/2026 08:00 - Beto Instalação: <Mídia oculta>
+18/12/2026 08:12 - Carlos Vidraçaria: agora não consigo, depois te falo
+18/12/2026 08:30 - Beto Instalação: <Mídia oculta>
+18/12/2026 09:10 - Carlos Vidraçaria: <Mídia oculta>
+18/12/2026 09:14 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+18/12/2026 09:33 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+18/12/2026 09:35 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+18/12/2026 09:51 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+18/12/2026 09:57 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+18/12/2026 10:25 - Ana Atendimento: Cliente ligando aqui (11) 98888-0000 querendo previsão da instalação, o que eu falo?
+18/12/2026 10:30 - Carlos Vidraçaria: pode
+18/12/2026 10:34 - Ana Atendimento: Cliente ligando aqui (11) 98888-0000 querendo previsão da instalação, o que eu falo?
+18/12/2026 10:59 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+18/12/2026 11:12 - Carlos Vidraçaria: <Mídia oculta>
+18/12/2026 11:14 - Carlos Vidraçaria: vou ver
+18/12/2026 11:21 - Carlos Vidraçaria: <Mídia oculta>
+18/12/2026 11:24 - Carlos Vidraçaria: <Mídia oculta>
+18/12/2026 11:43 - Beto Instalação: <Mídia oculta>
+18/12/2026 11:55 - Carlos Vidraçaria: <Mídia oculta>
+18/12/2026 12:06 - Ana Atendimento: Duda o pix da Fernanda caiu? ela mandou o comprovante
+18/12/2026 12:26 - Carlos Vidraçaria: Beto e a obra do condomínio? já terminou?
+18/12/2026 12:51 - Carlos Vidraçaria: <Mídia oculta>
+18/12/2026 13:34 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+18/12/2026 14:09 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+18/12/2026 14:35 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+18/12/2026 14:37 - Carlos Vidraçaria: <Mídia oculta>
+18/12/2026 15:01 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+18/12/2026 15:41 - Carlos Vidraçaria: <Mídia oculta>
+18/12/2026 15:42 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+18/12/2026 15:56 - Ana Atendimento: Cliente perguntou se a gente instala espelho com led, a gente faz?
+18/12/2026 16:20 - Beto Instalação: <Mídia oculta>
+18/12/2026 16:33 - Ana Atendimento: Duda o pix da Fernanda caiu? ela mandou o comprovante
+18/12/2026 16:43 - Ana Atendimento: Cliente perguntou se a gente instala espelho com led, a gente faz?
+18/12/2026 16:53 - Carlos Vidraçaria: Ana, pode passar sim
+18/12/2026 17:43 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+18/12/2026 18:08 - Carlos Vidraçaria: ok
+18/12/2026 19:40 - Carlos Vidraçaria: Duda quanto entrou essa semana?
+18/12/2026 19:43 - Carlos Vidraçaria: agora não consigo, depois te falo
+18/12/2026 19:46 - Ana Atendimento: Cliente perguntou se a gente instala espelho com led, a gente faz?
+18/12/2026 19:57 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+18/12/2026 19:57 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+18/12/2026 21:53 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+18/12/2026 21:58 - Carlos Vidraçaria: <Mídia oculta>
+18/12/2026 22:47 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+18/12/2026 23:27 - Carlos Vidraçaria: vou ver
+19/12/2026 07:05 - Duda Financeiro: Alguém me passa o CPF do cliente do espelho? pra emitir nota
+19/12/2026 07:30 - Carlos Vidraçaria: pode
+19/12/2026 09:24 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+19/12/2026 09:24 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+19/12/2026 09:26 - Carlos Vidraçaria: agora não consigo, depois te falo
+19/12/2026 09:45 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+19/12/2026 09:48 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+19/12/2026 09:50 - Carlos Vidraçaria: <Mídia oculta>
+19/12/2026 09:54 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+19/12/2026 10:00 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+19/12/2026 10:31 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+19/12/2026 10:40 - Ana Atendimento: Cliente ligando aqui (11) 98888-0000 querendo previsão da instalação, o que eu falo?
+19/12/2026 10:43 - Carlos Vidraçaria: <Mídia oculta>
+19/12/2026 11:43 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+19/12/2026 11:55 - Carlos Vidraçaria: <Mídia oculta>
+19/12/2026 12:15 - Beto Instalação: <Mídia oculta>
+19/12/2026 12:21 - Carlos Vidraçaria: pode
+19/12/2026 12:30 - Carlos Vidraçaria: pode
+19/12/2026 14:18 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+19/12/2026 14:22 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+19/12/2026 14:39 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+19/12/2026 14:43 - Carlos Vidraçaria: ok
+19/12/2026 14:54 - Carlos Vidraçaria: Beto e a obra do condomínio? já terminou?
+19/12/2026 15:02 - Carlos Vidraçaria: pode
+19/12/2026 15:42 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+19/12/2026 15:49 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+19/12/2026 16:00 - Beto Instalação: <Mídia oculta>
+19/12/2026 16:03 - Carlos Vidraçaria: <Mídia oculta>
+19/12/2026 16:06 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+19/12/2026 17:35 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+19/12/2026 17:39 - Carlos Vidraçaria: pode
+19/12/2026 17:47 - Carlos Vidraçaria: agora não consigo, depois te falo
+19/12/2026 19:02 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+19/12/2026 19:06 - Carlos Vidraçaria: <Mídia oculta>
+19/12/2026 19:08 - Ana Atendimento: Duda me manda o boleto do Sr. Paulo de novo, ele disse que não chegou
+19/12/2026 19:50 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+19/12/2026 20:13 - Beto Instalação: Faltou a borracha do box, alguém leva na obra?
+19/12/2026 20:53 - Carlos Vidraçaria: <Mídia oculta>
+19/12/2026 22:50 - Carlos Vidraçaria: ok
+20/12/2026 09:11 - Ana Atendimento: Duda me manda o boleto do Sr. Paulo de novo, ele disse que não chegou
+20/12/2026 10:05 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+20/12/2026 10:32 - Beto Instalação: <Mídia oculta>
+20/12/2026 11:32 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+20/12/2026 11:39 - Carlos Vidraçaria: Beto e a obra do condomínio? já terminou?
+20/12/2026 13:05 - Carlos Vidraçaria: pode
+21/12/2026 07:46 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+21/12/2026 09:26 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+21/12/2026 09:35 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+21/12/2026 09:53 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+21/12/2026 10:06 - Carlos Vidraçaria: <Mídia oculta>
+21/12/2026 10:11 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+21/12/2026 10:15 - Carlos Vidraçaria: ok
+21/12/2026 10:25 - Ana Atendimento: Cliente ligando aqui (11) 98888-0000 querendo previsão da instalação, o que eu falo?
+21/12/2026 10:33 - Duda Financeiro: Alguém me passa o CPF do cliente do espelho? pra emitir nota
+21/12/2026 10:45 - Carlos Vidraçaria: <Mídia oculta>
+21/12/2026 10:46 - Carlos Vidraçaria: <Mídia oculta>
+21/12/2026 11:21 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+21/12/2026 12:01 - Carlos Vidraçaria: agora não consigo, depois te falo
+21/12/2026 12:59 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+21/12/2026 13:04 - Carlos Vidraçaria: vou ver
+21/12/2026 13:11 - Carlos Vidraçaria: <Mídia oculta>
+21/12/2026 14:49 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+21/12/2026 14:49 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+21/12/2026 15:16 - Beto Instalação: <Mídia oculta>
+21/12/2026 15:18 - Carlos Vidraçaria: Pessoal, todo pedido tem que vir com medida, endereço e telefone. de novo isso
+21/12/2026 16:23 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+21/12/2026 16:50 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+21/12/2026 17:27 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+21/12/2026 17:49 - Carlos Vidraçaria: agora não consigo, depois te falo
+21/12/2026 18:16 - Carlos Vidraçaria: <Mídia oculta>
+21/12/2026 19:24 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+21/12/2026 19:40 - Carlos Vidraçaria: <Mídia oculta>
+21/12/2026 20:53 - Carlos Vidraçaria: Ana, pode passar sim
+21/12/2026 21:21 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+21/12/2026 21:26 - Carlos Vidraçaria: vou ver
+22/12/2026 08:00 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+22/12/2026 08:39 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+22/12/2026 08:40 - Carlos Vidraçaria: ok
+22/12/2026 08:44 - Carlos Vidraçaria: <Mídia oculta>
+22/12/2026 09:29 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+22/12/2026 09:40 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+22/12/2026 09:46 - Carlos Vidraçaria: Beto e a obra do condomínio? já terminou?
+22/12/2026 09:53 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+22/12/2026 10:58 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+22/12/2026 11:38 - Carlos Vidraçaria: <Mídia oculta>
+22/12/2026 12:11 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+22/12/2026 12:17 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+22/12/2026 12:34 - Carlos Vidraçaria: Ana, pode passar sim
+22/12/2026 12:36 - Carlos Vidraçaria: vou ver
+22/12/2026 14:55 - Beto Instalação: <Mídia oculta>
+22/12/2026 15:33 - Carlos Vidraçaria: Ana, pode passar sim
+22/12/2026 15:51 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+22/12/2026 15:56 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+22/12/2026 16:16 - Carlos Vidraçaria: pode
+22/12/2026 16:41 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+22/12/2026 16:44 - Carlos Vidraçaria: Ana, pode passar sim
+22/12/2026 17:12 - Beto Instalação: <Mídia oculta>
+22/12/2026 17:14 - Carlos Vidraçaria: <Mídia oculta>
+22/12/2026 17:25 - Beto Instalação: <Mídia oculta>
+22/12/2026 17:46 - Carlos Vidraçaria: agora não consigo, depois te falo
+22/12/2026 18:36 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+22/12/2026 20:59 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+22/12/2026 21:10 - Ana Atendimento: Duda me manda o boleto do Sr. Paulo de novo, ele disse que não chegou
+22/12/2026 21:12 - Beto Instalação: <Mídia oculta>
+22/12/2026 21:15 - Carlos Vidraçaria: vou ver
+22/12/2026 21:24 - Carlos Vidraçaria: ok
+22/12/2026 23:02 - Carlos Vidraçaria: agora não consigo, depois te falo
+23/12/2026 07:29 - Carlos Vidraçaria: Ana, pode passar sim
+23/12/2026 07:30 - Carlos Vidraçaria: <Mídia oculta>
+23/12/2026 07:40 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+23/12/2026 08:45 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+23/12/2026 09:21 - Ana Atendimento: Cliente ligando aqui (11) 98888-0000 querendo previsão da instalação, o que eu falo?
+23/12/2026 09:39 - Carlos Vidraçaria: <Mídia oculta>
+23/12/2026 09:54 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+23/12/2026 10:36 - Carlos Vidraçaria: <Mídia oculta>
+23/12/2026 11:38 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+23/12/2026 11:43 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+23/12/2026 11:45 - Carlos Vidraçaria: <Mídia oculta>
+23/12/2026 11:55 - Duda Financeiro: Alguém me passa o CPF do cliente do espelho? pra emitir nota
+23/12/2026 12:54 - Carlos Vidraçaria: <Mídia oculta>
+23/12/2026 13:05 - Ana Atendimento: Duda me manda o boleto do Sr. Paulo de novo, ele disse que não chegou
+23/12/2026 13:27 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+23/12/2026 13:33 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+23/12/2026 13:35 - Carlos Vidraçaria: <Mídia oculta>
+23/12/2026 13:47 - Duda Financeiro: Ana quem fechou o pedido 2231? preciso emitir a nota
+23/12/2026 14:09 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+23/12/2026 14:20 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+23/12/2026 14:27 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+23/12/2026 14:42 - Carlos Vidraçaria: agora não consigo, depois te falo
+23/12/2026 14:45 - Carlos Vidraçaria: vou ver
+23/12/2026 14:52 - Carlos Vidraçaria: <Mídia oculta>
+23/12/2026 15:53 - Carlos Vidraçaria: Ana, pode passar sim
+23/12/2026 16:04 - Duda Financeiro: Ana quem fechou o pedido 2231? preciso emitir a nota
+23/12/2026 16:22 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+23/12/2026 16:23 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+23/12/2026 16:47 - Carlos Vidraçaria: agora não consigo, depois te falo
+23/12/2026 17:05 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+23/12/2026 17:10 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+23/12/2026 17:46 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+23/12/2026 18:11 - Carlos Vidraçaria: <Mídia oculta>
+23/12/2026 18:12 - Carlos Vidraçaria: <Mídia oculta>
+23/12/2026 19:05 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+23/12/2026 19:27 - Beto Instalação: <Mídia oculta>
+23/12/2026 19:39 - Carlos Vidraçaria: vou ver
+23/12/2026 21:26 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+23/12/2026 21:30 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+23/12/2026 21:42 - Carlos Vidraçaria: ok
+23/12/2026 21:51 - Carlos Vidraçaria: ok
+24/12/2026 08:10 - Beto Instalação: <Mídia oculta>
+24/12/2026 08:29 - Ana Atendimento: Cliente ligando aqui (11) 98888-0000 querendo previsão da instalação, o que eu falo?
+24/12/2026 08:49 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+24/12/2026 09:10 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+24/12/2026 09:26 - Carlos Vidraçaria: Ana, pode passar sim
+24/12/2026 10:26 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+24/12/2026 10:47 - Carlos Vidraçaria: Ana, pode passar sim
+24/12/2026 11:00 - Carlos Vidraçaria: <Mídia oculta>
+24/12/2026 11:14 - Ana Atendimento: Duda me manda o boleto do Sr. Paulo de novo, ele disse que não chegou
+24/12/2026 11:19 - Carlos Vidraçaria: <Mídia oculta>
+24/12/2026 11:57 - Beto Instalação: Faltou a borracha do box, alguém leva na obra?
+24/12/2026 13:22 - Ana Atendimento: Duda o pix da Fernanda caiu? ela mandou o comprovante
+24/12/2026 13:39 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+24/12/2026 13:40 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+24/12/2026 14:05 - Carlos Vidraçaria: pode
+24/12/2026 14:30 - Carlos Vidraçaria: Beto e a obra do condomínio? já terminou?
+24/12/2026 14:36 - Carlos Vidraçaria: Ana, pode passar sim
+24/12/2026 14:37 - Carlos Vidraçaria: agora não consigo, depois te falo
+24/12/2026 14:48 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+24/12/2026 14:57 - Carlos Vidraçaria: ok
+24/12/2026 15:02 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+24/12/2026 15:51 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+24/12/2026 15:53 - Carlos Vidraçaria: <Mídia oculta>
+24/12/2026 16:02 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+24/12/2026 16:25 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+24/12/2026 16:25 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+24/12/2026 17:01 - Beto Instalação: <Mídia oculta>
+24/12/2026 17:19 - Carlos Vidraçaria: <Mídia oculta>
+24/12/2026 17:48 - Carlos Vidraçaria: <Mídia oculta>
+24/12/2026 18:03 - Beto Instalação: <Mídia oculta>
+24/12/2026 18:32 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+24/12/2026 19:11 - Carlos Vidraçaria: <Mídia oculta>
+24/12/2026 19:25 - Carlos Vidraçaria: <Mídia oculta>
+24/12/2026 20:33 - Carlos Vidraçaria: Beto e a obra do condomínio? já terminou?
+24/12/2026 20:49 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+24/12/2026 21:29 - Carlos Vidraçaria: <Mídia oculta>
+24/12/2026 22:03 - Ana Atendimento: Carlos, cliente quer saber quanto fica o box frontal de 1,20 com instalação
+24/12/2026 22:13 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+24/12/2026 22:38 - Carlos Vidraçaria: <Mídia oculta>
+25/12/2026 01:03 - Carlos Vidraçaria: <Mídia oculta>
+25/12/2026 08:55 - Beto Instalação: Carlos a medida da janela veio errada, vou ter que voltar lá amanhã
+25/12/2026 09:14 - Carlos Vidraçaria: Duda quanto entrou essa semana?
+25/12/2026 09:23 - Duda Financeiro: Ana quem fechou o pedido 2231? preciso emitir a nota
+25/12/2026 09:40 - Carlos Vidraçaria: <Mídia oculta>
+25/12/2026 09:57 - Duda Financeiro: Carlos, aprova a compra do alumínio? fornecedor pediu confirmação
+25/12/2026 10:22 - Ana Atendimento: Carlos posso dar 5% de desconto pro cliente da janela de correr?
+25/12/2026 10:37 - Beto Instalação: Faltou a borracha do box, alguém leva na obra?
+25/12/2026 10:37 - Beto Instalação: <Mídia oculta>
+25/12/2026 10:37 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+25/12/2026 10:42 - Carlos Vidraçaria: <Mídia oculta>
+25/12/2026 10:52 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+25/12/2026 11:10 - Ana Atendimento: Cliente ligando aqui (11) 98888-0000 querendo previsão da instalação, o que eu falo?
+25/12/2026 11:12 - Carlos Vidraçaria: <Mídia oculta>
+25/12/2026 11:30 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+25/12/2026 11:43 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+25/12/2026 12:23 - Carlos Vidraçaria: <Mídia oculta>
+25/12/2026 13:04 - Ana Atendimento: Cliente ligando aqui (11) 98888-0000 querendo previsão da instalação, o que eu falo?
+25/12/2026 13:16 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+25/12/2026 13:22 - Carlos Vidraçaria: vou ver
+25/12/2026 13:28 - Carlos Vidraçaria: vou ver
+25/12/2026 14:09 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+25/12/2026 14:22 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+25/12/2026 14:25 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+25/12/2026 14:27 - Carlos Vidraçaria: <Mídia oculta>
+25/12/2026 14:27 - Carlos Vidraçaria: pode
+25/12/2026 14:30 - Carlos Vidraçaria: ok
+25/12/2026 14:32 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+25/12/2026 14:34 - Carlos Vidraçaria: <Mídia oculta>
+25/12/2026 14:41 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+25/12/2026 14:54 - Carlos Vidraçaria: vou ver
+25/12/2026 15:56 - Carlos Vidraçaria: <Mídia oculta>
+25/12/2026 16:04 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+25/12/2026 16:16 - Carlos Vidraçaria: <Mídia oculta>
+25/12/2026 16:36 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+25/12/2026 16:37 - Carlos Vidraçaria: Ana, pode passar sim
+25/12/2026 16:38 - Carlos Vidraçaria: <Mídia oculta>
+25/12/2026 17:18 - Carlos Vidraçaria: <Mídia oculta>
+25/12/2026 17:21 - Beto Instalação: Já saiu o vidro da têmpera? tô esperando pra instalar
+25/12/2026 17:22 - Carlos Vidraçaria: <Mídia oculta>
+25/12/2026 17:52 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+25/12/2026 18:44 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+25/12/2026 19:07 - Carlos Vidraçaria: agora não consigo, depois te falo
+25/12/2026 19:58 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+25/12/2026 21:06 - Ana Atendimento: Alguém sabe o horário que a gente abre sábado? cliente perguntou de novo
+25/12/2026 21:13 - Carlos Vidraçaria: <Mídia oculta>
+25/12/2026 21:32 - Carlos Vidraçaria: Ana, pode passar sim
+25/12/2026 22:01 - Carlos Vidraçaria: <Mídia oculta>
+25/12/2026 22:21 - Carlos Vidraçaria: <Mídia oculta>
+26/12/2026 07:51 - Beto Instalação: Ana manda de novo o endereço da visita de amanhã por favor
+26/12/2026 07:56 - Carlos Vidraçaria: <Mídia oculta>
+26/12/2026 08:04 - Carlos Vidraçaria: <Mídia oculta>
+26/12/2026 08:36 - Ana Atendimento: Beto, cadê a medida da obra do condomínio? cliente cobrando aqui
+26/12/2026 09:41 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+26/12/2026 10:53 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+26/12/2026 12:08 - Ana Atendimento: Bom dia! Olá, tudo bem? Seu orçamento foi recebido e em breve retornamos com o valor. Obrigada pela preferência!
+26/12/2026 12:42 - Carlos Vidraçaria: Duda quanto entrou essa semana?
+26/12/2026 12:43 - Carlos Vidraçaria: <Mídia oculta>
+26/12/2026 14:33 - Beto Instalação: Ana qual o endereço do cliente das 14h? não tá na agenda
+26/12/2026 15:45 - Carlos Vidraçaria: Ana, pode passar sim
+26/12/2026 16:21 - Ana Atendimento: Beto já foi na casa da dona Marta? ela perguntou a previsão
+26/12/2026 16:24 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+26/12/2026 17:48 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+26/12/2026 18:10 - Ana Atendimento: Duda me manda o boleto do Sr. Paulo de novo, ele disse que não chegou
+26/12/2026 18:14 - Carlos Vidraçaria: ok
+26/12/2026 18:31 - Carlos Vidraçaria: Ana, pode passar sim
+26/12/2026 19:19 - Ana Atendimento: Qual o prazo de entrega do vidro temperado 8mm? cliente quer saber
+26/12/2026 19:24 - Carlos Vidraçaria: pode
+26/12/2026 19:31 - Ana Atendimento: Carlos, o cliente do box da rua 7 tá perguntando o valor do box de canto, posso passar 1.450?
+26/12/2026 19:45 - Duda Financeiro: Alguém me passa o CPF do cliente do espelho? pra emitir nota
+26/12/2026 20:04 - Carlos Vidraçaria: Pode dar até 5%, mais que isso me pergunta
+26/12/2026 20:11 - Carlos Vidraçaria: <Mídia oculta>
+26/12/2026 21:35 - Carlos Vidraçaria: <Mídia oculta>
